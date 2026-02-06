@@ -1461,10 +1461,31 @@ ul, ol {
     .hero {
         min-height: auto;
         padding: 100px 0 60px;
+        overflow: hidden;
+    }
+    
+    .hero .container {
+        overflow: hidden;
     }
     
     .hero h1 {
         font-size: 2rem;
+    }
+    
+    .hero-visual {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+    
+    .hero-image-container {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    .hero-placeholder {
+        min-height: 250px;
+        width: 100%;
     }
     
     .hero-stats {
